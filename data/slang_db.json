@@ -1,0 +1,2948 @@
+﻿{
+    "zones":  [
+                  {
+                      "id":  "costeno",
+                      "name":  "CosteÃ±o"
+                  },
+                  {
+                      "id":  "paisa",
+                      "name":  "Paisa"
+                  },
+                  {
+                      "id":  "rolo",
+                      "name":  "Rolo"
+                  },
+                  {
+                      "id":  "pastuso",
+                      "name":  "Pastuso"
+                  },
+                  {
+                      "id":  "caleno",
+                      "name":  "CaleÃ±o"
+                  },
+                  {
+                      "id":  "llanero",
+                      "name":  "Llanero"
+                  }
+              ],
+    "terms":  [
+                  {
+                      "id":  "costeno-aja",
+                      "slang":  "aja",
+                      "variants":  [
+                                       "aja",
+                                       "ajÃ¡"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "hola, dime",
+                      "meaning":  "Saludo o forma de pedir que alguien continue hablando.",
+                      "tags":  [
+                                   "saludo",
+                                   "conversacion"
+                               ],
+                      "examples":  [
+                                       "Aja, y entonces que paso?"
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "saludo",
+                                           "keywords":  [
+                                                            "que mas",
+                                                            "como vas",
+                                                            "entonces"
+                                                        ],
+                                           "standard":  "hola, dime",
+                                           "meaning":  "Saludo informal o apertura de conversacion."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-cipote",
+                      "slang":  "cipote",
+                      "variants":  [
+                                       "cipote"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "muy grande",
+                      "meaning":  "Algo de gran tamano o intensidad.",
+                      "tags":  [
+                                   "intensificador"
+                               ],
+                      "examples":  [
+                                       "Hace un cipote calor."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "intensidad",
+                                           "keywords":  [
+                                                            "calor",
+                                                            "problema",
+                                                            "fiesta",
+                                                            "vaina"
+                                                        ],
+                                           "standard":  "muy grande",
+                                           "meaning":  "Intensificador para tamano, cantidad o fuerza."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-bololo",
+                      "slang":  "bololo",
+                      "variants":  [
+                                       "bololo",
+                                       "bololÃ³"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "desorden o problema",
+                      "meaning":  "Situacion confusa, pelea o enredo.",
+                      "tags":  [
+                                   "problema"
+                               ],
+                      "examples":  [
+                                       "Se armo un bololo en la esquina."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "conflicto",
+                                           "keywords":  [
+                                                            "armo",
+                                                            "pelea",
+                                                            "problema",
+                                                            "enredo"
+                                                        ],
+                                           "standard":  "desorden o problema",
+                                           "meaning":  "Situacion conflictiva o confusa."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-mamar-gallo",
+                      "slang":  "mamar gallo",
+                      "variants":  [
+                                       "mamar gallo",
+                                       "mamando gallo",
+                                       "mame gallo"
+                                   ],
+                      "zones":  [
+                                    "costeno",
+                                    "caleno"
+                                ],
+                      "standard":  "bromear o perder el tiempo",
+                      "meaning":  "Tomar algo en broma o dilatar una situacion.",
+                      "tags":  [
+                                   "humor",
+                                   "tiempo"
+                               ],
+                      "examples":  [
+                                       "No me mames gallo con esa entrega."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "broma",
+                                           "keywords":  [
+                                                            "risa",
+                                                            "chiste",
+                                                            "broma"
+                                                        ],
+                                           "standard":  "bromear",
+                                           "meaning":  "Decir algo sin total seriedad."
+                                       },
+                                       {
+                                           "name":  "dilacion",
+                                           "keywords":  [
+                                                            "entrega",
+                                                            "trabajo",
+                                                            "esperando",
+                                                            "demora"
+                                                        ],
+                                           "standard":  "perder el tiempo",
+                                           "meaning":  "Retrasar una tarea o evadirla."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-nojoda",
+                      "slang":  "nojoda",
+                      "variants":  [
+                                       "nojoda",
+                                       "no joda"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "vaya, que sorpresa",
+                      "meaning":  "Exclamacion de sorpresa, molestia o enfasis.",
+                      "tags":  [
+                                   "exclamacion"
+                               ],
+                      "examples":  [
+                                       "Nojoda, que calor tan bravo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "sorpresa",
+                                           "keywords":  [
+                                                            "calor",
+                                                            "bravo",
+                                                            "increible",
+                                                            "mucho"
+                                                        ],
+                                           "standard":  "vaya, que sorpresa",
+                                           "meaning":  "Expresion emocional de enfasis."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-pelao",
+                      "slang":  "pelao",
+                      "variants":  [
+                                       "pelao",
+                                       "pelado"
+                                   ],
+                      "zones":  [
+                                    "costeno",
+                                    "paisa"
+                                ],
+                      "standard":  "joven",
+                      "meaning":  "Nino, joven o persona menor.",
+                      "tags":  [
+                                   "persona"
+                               ],
+                      "examples":  [
+                                       "Ese pelao juega muy bien."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "persona joven",
+                                           "keywords":  [
+                                                            "colegio",
+                                                            "juega",
+                                                            "nino",
+                                                            "muchacho"
+                                                        ],
+                                           "standard":  "joven",
+                                           "meaning":  "Persona joven o menor de edad."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-parce",
+                      "slang":  "parce",
+                      "variants":  [
+                                       "parce",
+                                       "parcero",
+                                       "parcera"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "amigo",
+                      "meaning":  "Forma cercana de llamar a un amigo o conocido.",
+                      "tags":  [
+                                   "persona",
+                                   "amistad"
+                               ],
+                      "examples":  [
+                                       "Parce, vamos a comer algo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "amistad",
+                                           "keywords":  [
+                                                            "vamos",
+                                                            "oye",
+                                                            "hablamos",
+                                                            "amigo"
+                                                        ],
+                                           "standard":  "amigo",
+                                           "meaning":  "Tratamiento informal y amistoso."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-berraco",
+                      "slang":  "berraco",
+                      "variants":  [
+                                       "berraco",
+                                       "verraco",
+                                       "berraca",
+                                       "verraca"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "muy capaz",
+                      "meaning":  "Persona fuerte, capaz o situacion dificil segun el contexto.",
+                      "tags":  [
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Ella es una berraca para los negocios."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "habilidad",
+                                           "keywords":  [
+                                                            "capaz",
+                                                            "trabajo",
+                                                            "negocios",
+                                                            "estudio",
+                                                            "logro"
+                                                        ],
+                                           "standard":  "muy capaz",
+                                           "meaning":  "Persona talentosa, fuerte o trabajadora."
+                                       },
+                                       {
+                                           "name":  "dificultad",
+                                           "keywords":  [
+                                                            "examen",
+                                                            "problema",
+                                                            "duro",
+                                                            "dificil"
+                                                        ],
+                                           "standard":  "muy dificil",
+                                           "meaning":  "Situacion compleja o exigente."
+                                       },
+                                       {
+                                           "name":  "enojo",
+                                           "keywords":  [
+                                                            "rabia",
+                                                            "bravo",
+                                                            "molesto",
+                                                            "enojado"
+                                                        ],
+                                           "standard":  "enojado",
+                                           "meaning":  "Persona molesta o irritada."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-camellar",
+                      "slang":  "camellar",
+                      "variants":  [
+                                       "camellar",
+                                       "camello",
+                                       "camellando"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo"
+                                ],
+                      "standard":  "trabajar",
+                      "meaning":  "Trabajar o empleo.",
+                      "tags":  [
+                                   "trabajo"
+                               ],
+                      "examples":  [
+                                       "Estoy camellando desde temprano."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "trabajo",
+                                           "keywords":  [
+                                                            "oficina",
+                                                            "turno",
+                                                            "plata",
+                                                            "jefe",
+                                                            "temprano"
+                                                        ],
+                                           "standard":  "trabajar",
+                                           "meaning":  "Realizar una labor o empleo."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-charro",
+                      "slang":  "charro",
+                      "variants":  [
+                                       "charro",
+                                       "charra"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "gracioso",
+                      "meaning":  "Algo divertido o curioso.",
+                      "tags":  [
+                                   "humor"
+                               ],
+                      "examples":  [
+                                       "Que historia tan charra."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "humor",
+                                           "keywords":  [
+                                                            "risa",
+                                                            "historia",
+                                                            "cuento",
+                                                            "chiste"
+                                                        ],
+                                           "standard":  "gracioso",
+                                           "meaning":  "Algo que causa risa o resulta curioso."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-que-hubo",
+                      "slang":  "que hubo",
+                      "variants":  [
+                                       "que hubo",
+                                       "que hubo pues",
+                                       "quiubo",
+                                       "quihubo"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "hola, como estas",
+                      "meaning":  "Saludo informal.",
+                      "tags":  [
+                                   "saludo"
+                               ],
+                      "examples":  [
+                                       "Quiubo pues, todo bien?"
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "saludo",
+                                           "keywords":  [
+                                                            "todo bien",
+                                                            "como estas",
+                                                            "pues"
+                                                        ],
+                                           "standard":  "hola, como estas",
+                                           "meaning":  "Saludo de confianza."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-pues",
+                      "slang":  "pues",
+                      "variants":  [
+                                       "pues"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "",
+                      "meaning":  "Muletilla paisa que da enfasis o naturalidad a la frase.",
+                      "tags":  [
+                                   "muletilla"
+                               ],
+                      "examples":  [
+                                       "Hagale pues."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "enfasis",
+                                           "keywords":  [
+                                                            "hagale",
+                                                            "bueno",
+                                                            "listo",
+                                                            "vamos"
+                                                        ],
+                                           "standard":  "",
+                                           "meaning":  "Particula enfatica que puede omitirse en espanol neutro."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-sumerce",
+                      "slang":  "sumerce",
+                      "variants":  [
+                                       "sumerce",
+                                       "sumercÃ©",
+                                       "su merce",
+                                       "su mercÃ©"
+                                   ],
+                      "zones":  [
+                                    "rolo"
+                                ],
+                      "standard":  "usted",
+                      "meaning":  "Tratamiento respetuoso o afectuoso.",
+                      "tags":  [
+                                   "tratamiento"
+                               ],
+                      "examples":  [
+                                       "Sumerce quiere tinto?"
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "tratamiento",
+                                           "keywords":  [
+                                                            "quiere",
+                                                            "manda",
+                                                            "gracias",
+                                                            "tinto"
+                                                        ],
+                                           "standard":  "usted",
+                                           "meaning":  "Forma de dirigirse a otra persona con respeto o carino."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-chino",
+                      "slang":  "chino",
+                      "variants":  [
+                                       "chino",
+                                       "china",
+                                       "chinos"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "llanero"
+                                ],
+                      "standard":  "nino o joven",
+                      "meaning":  "Nino, joven o muchacho.",
+                      "tags":  [
+                                   "persona"
+                               ],
+                      "examples":  [
+                                       "El chino salio del colegio."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "menor de edad",
+                                           "keywords":  [
+                                                            "colegio",
+                                                            "tarea",
+                                                            "jugar",
+                                                            "muchacho",
+                                                            "nino"
+                                                        ],
+                                           "standard":  "nino o joven",
+                                           "meaning":  "Persona joven o menor."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-nero",
+                      "slang":  "nero",
+                      "variants":  [
+                                       "Ã±ero",
+                                       "nero",
+                                       "Ã±era",
+                                       "nera"
+                                   ],
+                      "zones":  [
+                                    "rolo"
+                                ],
+                      "standard":  "amigo o persona de barrio",
+                      "meaning":  "Puede ser trato amistoso o referencia a alguien de estilo popular; depende del tono.",
+                      "tags":  [
+                                   "persona",
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Que hubo, Ã±ero."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "amistoso",
+                                           "keywords":  [
+                                                            "que hubo",
+                                                            "parche",
+                                                            "amigo",
+                                                            "todo bien"
+                                                        ],
+                                           "standard":  "amigo",
+                                           "meaning":  "Tratamiento informal entre conocidos."
+                                       },
+                                       {
+                                           "name":  "descriptivo",
+                                           "keywords":  [
+                                                            "barrio",
+                                                            "calle",
+                                                            "persona",
+                                                            "man"
+                                                        ],
+                                           "standard":  "persona de estilo popular",
+                                           "meaning":  "Descripcion social informal que puede sonar despectiva."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-guache",
+                      "slang":  "guache",
+                      "variants":  [
+                                       "guache",
+                                       "guacha"
+                                   ],
+                      "zones":  [
+                                    "rolo"
+                                ],
+                      "standard":  "grosero",
+                      "meaning":  "Persona descortes o comportamiento grosero.",
+                      "tags":  [
+                                   "comportamiento"
+                               ],
+                      "examples":  [
+                                       "Fue muy guache con la mesera."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "mala educacion",
+                                           "keywords":  [
+                                                            "grosero",
+                                                            "mesera",
+                                                            "trato",
+                                                            "hablo",
+                                                            "respondio"
+                                                        ],
+                                           "standard":  "grosero",
+                                           "meaning":  "Comportamiento descortes."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-jarto",
+                      "slang":  "jarto",
+                      "variants":  [
+                                       "jarto",
+                                       "jarta"
+                                   ],
+                      "zones":  [
+                                    "rolo"
+                                ],
+                      "standard":  "aburrido o molesto",
+                      "meaning":  "Algo pesado, aburrido o incomodo.",
+                      "tags":  [
+                                   "emocion"
+                               ],
+                      "examples":  [
+                                       "Ese tramite esta muy jarto."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "molestia",
+                                           "keywords":  [
+                                                            "tramite",
+                                                            "fila",
+                                                            "clase",
+                                                            "espera",
+                                                            "aburrido"
+                                                        ],
+                                           "standard":  "aburrido o molesto",
+                                           "meaning":  "Situacion tediosa."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-paila",
+                      "slang":  "paila",
+                      "variants":  [
+                                       "paila"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "caleno"
+                                ],
+                      "standard":  "mal o complicado",
+                      "meaning":  "Situacion negativa, dificil o sin solucion inmediata.",
+                      "tags":  [
+                                   "problema"
+                               ],
+                      "examples":  [
+                                       "Si no entregamos hoy, paila."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "problema",
+                                           "keywords":  [
+                                                            "no",
+                                                            "perdimos",
+                                                            "entregamos",
+                                                            "grave",
+                                                            "mal"
+                                                        ],
+                                           "standard":  "mal o complicado",
+                                           "meaning":  "Resultado desfavorable."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-dar-papaya",
+                      "slang":  "dar papaya",
+                      "variants":  [
+                                       "dar papaya",
+                                       "dio papaya",
+                                       "dando papaya"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "caleno",
+                                    "paisa"
+                                ],
+                      "standard":  "exponerse innecesariamente",
+                      "meaning":  "Facilitar que algo malo ocurra por descuido.",
+                      "tags":  [
+                                   "precaucion"
+                               ],
+                      "examples":  [
+                                       "No des papaya con el celular en la calle."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "riesgo",
+                                           "keywords":  [
+                                                            "celular",
+                                                            "calle",
+                                                            "robo",
+                                                            "cuidado",
+                                                            "descuidado"
+                                                        ],
+                                           "standard":  "exponerse innecesariamente",
+                                           "meaning":  "Actuar con descuido ante un riesgo."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-achichay",
+                      "slang":  "achichay",
+                      "variants":  [
+                                       "achichay",
+                                       "achachay"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "que frio",
+                      "meaning":  "Exclamacion ante el frio.",
+                      "tags":  [
+                                   "clima",
+                                   "exclamacion"
+                               ],
+                      "examples":  [
+                                       "Achichay, traiga ruana."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "frio",
+                                           "keywords":  [
+                                                            "ruana",
+                                                            "noche",
+                                                            "helado",
+                                                            "frio"
+                                                        ],
+                                           "standard":  "que frio",
+                                           "meaning":  "Expresion para temperatura baja."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-achichucas",
+                      "slang":  "achichucas",
+                      "variants":  [
+                                       "achichucas",
+                                       "achichucay"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "que calor",
+                      "meaning":  "Exclamacion ante el calor.",
+                      "tags":  [
+                                   "clima",
+                                   "exclamacion"
+                               ],
+                      "examples":  [
+                                       "Achichucas, esta sopa esta hirviendo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "calor",
+                                           "keywords":  [
+                                                            "sopa",
+                                                            "hirviendo",
+                                                            "sol",
+                                                            "caliente"
+                                                        ],
+                                           "standard":  "que calor",
+                                           "meaning":  "Expresion para temperatura alta."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-guagua",
+                      "slang":  "guagua",
+                      "variants":  [
+                                       "guagua",
+                                       "guaguas"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "bebe o nino pequeno",
+                      "meaning":  "Bebe o nino pequeno.",
+                      "tags":  [
+                                   "persona"
+                               ],
+                      "examples":  [
+                                       "La guagua esta dormida."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "infancia",
+                                           "keywords":  [
+                                                            "dormida",
+                                                            "bebe",
+                                                            "mama",
+                                                            "cuna"
+                                                        ],
+                                           "standard":  "bebe o nino pequeno",
+                                           "meaning":  "Menor de muy corta edad."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-atatay",
+                      "slang":  "atatay",
+                      "variants":  [
+                                       "atatay"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "que asco",
+                      "meaning":  "Exclamacion de desagrado.",
+                      "tags":  [
+                                   "exclamacion"
+                               ],
+                      "examples":  [
+                                       "Atatay, eso huele feo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "desagrado",
+                                           "keywords":  [
+                                                            "huele",
+                                                            "feo",
+                                                            "sucio",
+                                                            "asco"
+                                                        ],
+                                           "standard":  "que asco",
+                                           "meaning":  "Expresion de disgusto."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-taita",
+                      "slang":  "taita",
+                      "variants":  [
+                                       "taita"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "padre o mayor respetado",
+                      "meaning":  "Padre, abuelo o figura mayor de respeto.",
+                      "tags":  [
+                                   "familia",
+                                   "respeto"
+                               ],
+                      "examples":  [
+                                       "El taita llego temprano."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "familia",
+                                           "keywords":  [
+                                                            "abuelo",
+                                                            "papa",
+                                                            "mayor",
+                                                            "familia"
+                                                        ],
+                                           "standard":  "padre o mayor respetado",
+                                           "meaning":  "Figura familiar o comunitaria de respeto."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-chumado",
+                      "slang":  "chumado",
+                      "variants":  [
+                                       "chumado",
+                                       "chumada"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "borracho",
+                      "meaning":  "Persona bajo efectos del alcohol.",
+                      "tags":  [
+                                   "estado"
+                               ],
+                      "examples":  [
+                                       "Salio chumado de la fiesta."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "alcohol",
+                                           "keywords":  [
+                                                            "fiesta",
+                                                            "trago",
+                                                            "cerveza",
+                                                            "borracho"
+                                                        ],
+                                           "standard":  "borracho",
+                                           "meaning":  "Estado de embriaguez."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-ve",
+                      "slang":  "ve",
+                      "variants":  [
+                                       "ve"
+                                   ],
+                      "zones":  [
+                                    "caleno"
+                                ],
+                      "standard":  "oye",
+                      "meaning":  "Llamado de atencion o muletilla conversacional.",
+                      "tags":  [
+                                   "muletilla"
+                               ],
+                      "examples":  [
+                                       "Ve, vamos al parque."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "llamado",
+                                           "keywords":  [
+                                                            "vamos",
+                                                            "mira",
+                                                            "oiga",
+                                                            "veni"
+                                                        ],
+                                           "standard":  "oye",
+                                           "meaning":  "Forma de llamar la atencion."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-ois",
+                      "slang":  "ois",
+                      "variants":  [
+                                       "ois",
+                                       "oÃ­s"
+                                   ],
+                      "zones":  [
+                                    "caleno"
+                                ],
+                      "standard":  "oyes",
+                      "meaning":  "Muletilla o forma de confirmar que la otra persona escucha.",
+                      "tags":  [
+                                   "muletilla"
+                               ],
+                      "examples":  [
+                                       "Eso estuvo bueno, ois."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "confirmacion",
+                                           "keywords":  [
+                                                            "bueno",
+                                                            "viste",
+                                                            "cierto",
+                                                            "mira"
+                                                        ],
+                                           "standard":  "oyes",
+                                           "meaning":  "Particula conversacional de confirmacion."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-borondo",
+                      "slang":  "borondo",
+                      "variants":  [
+                                       "borondo",
+                                       "borondito"
+                                   ],
+                      "zones":  [
+                                    "caleno"
+                                ],
+                      "standard":  "paseo corto",
+                      "meaning":  "Salida breve, vuelta o paseo.",
+                      "tags":  [
+                                   "actividad"
+                               ],
+                      "examples":  [
+                                       "Demos un borondo por San Antonio."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "paseo",
+                                           "keywords":  [
+                                                            "salir",
+                                                            "vuelta",
+                                                            "caminar",
+                                                            "barrio"
+                                                        ],
+                                           "standard":  "paseo corto",
+                                           "meaning":  "Salida informal o caminata."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-desparche",
+                      "slang":  "desparche",
+                      "variants":  [
+                                       "desparche"
+                                   ],
+                      "zones":  [
+                                    "caleno",
+                                    "rolo"
+                                ],
+                      "standard":  "aburrimiento o falta de plan",
+                      "meaning":  "No tener plan o estar aburrido.",
+                      "tags":  [
+                                   "ocio"
+                               ],
+                      "examples":  [
+                                       "Estoy en severo desparche."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "sin plan",
+                                           "keywords":  [
+                                                            "aburrido",
+                                                            "plan",
+                                                            "hacer",
+                                                            "casa"
+                                                        ],
+                                           "standard":  "aburrimiento o falta de plan",
+                                           "meaning":  "Estado de ocio sin actividad clara."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-recocha",
+                      "slang":  "recocha",
+                      "variants":  [
+                                       "recocha",
+                                       "recochando"
+                                   ],
+                      "zones":  [
+                                    "caleno",
+                                    "costeno"
+                                ],
+                      "standard":  "broma o relajo",
+                      "meaning":  "Ambiente de juego, broma o desorden alegre.",
+                      "tags":  [
+                                   "humor"
+                               ],
+                      "examples":  [
+                                       "La clase se volvio pura recocha."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "relajo",
+                                           "keywords":  [
+                                                            "clase",
+                                                            "risa",
+                                                            "broma",
+                                                            "fiesta"
+                                                        ],
+                                           "standard":  "broma o relajo",
+                                           "meaning":  "Ambiente informal y divertido."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-azotar-baldosa",
+                      "slang":  "azotar baldosa",
+                      "variants":  [
+                                       "azotar baldosa",
+                                       "azotando baldosa"
+                                   ],
+                      "zones":  [
+                                    "caleno"
+                                ],
+                      "standard":  "bailar mucho",
+                      "meaning":  "Bailar con energia.",
+                      "tags":  [
+                                   "baile"
+                               ],
+                      "examples":  [
+                                       "Esta noche vamos a azotar baldosa."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "baile",
+                                           "keywords":  [
+                                                            "salsa",
+                                                            "rumba",
+                                                            "noche",
+                                                            "discoteca"
+                                                        ],
+                                           "standard":  "bailar mucho",
+                                           "meaning":  "Bailar intensamente."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-catire",
+                      "slang":  "catire",
+                      "variants":  [
+                                       "catire",
+                                       "catira"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "persona rubia",
+                      "meaning":  "Persona de cabello claro.",
+                      "tags":  [
+                                   "persona"
+                               ],
+                      "examples":  [
+                                       "El catire llego a caballo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "descripcion",
+                                           "keywords":  [
+                                                            "cabello",
+                                                            "rubio",
+                                                            "claro",
+                                                            "persona"
+                                                        ],
+                                           "standard":  "persona rubia",
+                                           "meaning":  "Descripcion de rasgo fisico."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-pariente",
+                      "slang":  "pariente",
+                      "variants":  [
+                                       "pariente"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "amigo o conocido",
+                      "meaning":  "Tratamiento cercano para otra persona.",
+                      "tags":  [
+                                   "amistad"
+                               ],
+                      "examples":  [
+                                       "Como va, pariente?"
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "trato cercano",
+                                           "keywords":  [
+                                                            "como va",
+                                                            "saludo",
+                                                            "amigo",
+                                                            "venga"
+                                                        ],
+                                           "standard":  "amigo o conocido",
+                                           "meaning":  "Forma amistosa de dirigirse a alguien."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-guate",
+                      "slang":  "guate",
+                      "variants":  [
+                                       "guate"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "persona de otra region",
+                      "meaning":  "Forastero o persona no llanera.",
+                      "tags":  [
+                                   "persona",
+                                   "region"
+                               ],
+                      "examples":  [
+                                       "Ese guate no conoce el estero."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "forastero",
+                                           "keywords":  [
+                                                            "region",
+                                                            "forastero",
+                                                            "estero",
+                                                            "llano"
+                                                        ],
+                                           "standard":  "persona de otra region",
+                                           "meaning":  "Persona que viene de fuera del Llano."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-conuco",
+                      "slang":  "conuco",
+                      "variants":  [
+                                       "conuco"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "pequena parcela",
+                      "meaning":  "Terreno pequeno de cultivo.",
+                      "tags":  [
+                                   "campo"
+                               ],
+                      "examples":  [
+                                       "Vamos al conuco por yuca."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "campo",
+                                           "keywords":  [
+                                                            "yuca",
+                                                            "cultivo",
+                                                            "parcela",
+                                                            "finca"
+                                                        ],
+                                           "standard":  "pequena parcela",
+                                           "meaning":  "Zona de cultivo familiar o pequena."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-arrecho",
+                      "slang":  "arrecho",
+                      "variants":  [
+                                       "arrecho",
+                                       "arrecha"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "valiente o enojado",
+                      "meaning":  "Puede indicar valentia, energia o enojo segun el contexto.",
+                      "tags":  [
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Ese vaquero es arrecho para el trabajo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "valentia",
+                                           "keywords":  [
+                                                            "vaquero",
+                                                            "trabajo",
+                                                            "duro",
+                                                            "valiente",
+                                                            "caballo"
+                                                        ],
+                                           "standard":  "valiente o energico",
+                                           "meaning":  "Persona con fuerza, valentia o determinacion."
+                                       },
+                                       {
+                                           "name":  "enojo",
+                                           "keywords":  [
+                                                            "rabia",
+                                                            "bravo",
+                                                            "molesto",
+                                                            "pelea"
+                                                        ],
+                                           "standard":  "enojado",
+                                           "meaning":  "Persona irritada o molesta."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-potro",
+                      "slang":  "potro",
+                      "variants":  [
+                                       "potro"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "caballo joven",
+                      "meaning":  "Caballo joven, tambien puede usarse como comparacion de energia.",
+                      "tags":  [
+                                   "campo"
+                               ],
+                      "examples":  [
+                                       "El potro salio corriendo por la manga."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "caballo",
+                                           "keywords":  [
+                                                            "caballo",
+                                                            "manga",
+                                                            "sabana",
+                                                            "corriendo"
+                                                        ],
+                                           "standard":  "caballo joven",
+                                           "meaning":  "Animal joven de trabajo o monta."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-chimba",
+                      "slang":  "chimba",
+                      "variants":  [
+                                       "chimba",
+                                       "chimbita"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno"
+                                ],
+                      "standard":  "genial",
+                      "meaning":  "Puede ser algo muy bueno o, con negacion, algo falso o malo.",
+                      "tags":  [
+                                   "contextual",
+                                   "popular"
+                               ],
+                      "examples":  [
+                                       "Que chimba de concierto.",
+                                       "Ni chimba que voy tarde."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "positivo",
+                                           "keywords":  [
+                                                            "que",
+                                                            "muy",
+                                                            "brutal",
+                                                            "concierto",
+                                                            "bueno",
+                                                            "bacano"
+                                                        ],
+                                           "standard":  "genial",
+                                           "meaning":  "Algo muy bueno, agradable o sorprendente."
+                                       },
+                                       {
+                                           "name":  "negacion",
+                                           "keywords":  [
+                                                            "ni",
+                                                            "no",
+                                                            "mentira",
+                                                            "falso"
+                                                        ],
+                                           "standard":  "no es cierto",
+                                           "meaning":  "Negacion enfatica o rechazo de una idea."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-bacano",
+                      "slang":  "bacano",
+                      "variants":  [
+                                       "bacano",
+                                       "bacana",
+                                       "bacanisimo",
+                                       "bacanÃ­simo"
+                                   ],
+                      "zones":  [
+                                    "costeno",
+                                    "paisa",
+                                    "caleno",
+                                    "rolo"
+                                ],
+                      "standard":  "agradable o excelente",
+                      "meaning":  "Algo bueno, agradable o de buena calidad.",
+                      "tags":  [
+                                   "positivo"
+                               ],
+                      "examples":  [
+                                       "Ese plan esta bacano."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "positivo",
+                                           "keywords":  [
+                                                            "plan",
+                                                            "fiesta",
+                                                            "persona",
+                                                            "muy",
+                                                            "esta"
+                                                        ],
+                                           "standard":  "agradable o excelente",
+                                           "meaning":  "Valoracion positiva."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-monda",
+                      "slang":  "monda",
+                      "variants":  [
+                                       "monda",
+                                       "mondita"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "cosa, problema o sorpresa",
+                      "meaning":  "Expresion costeÃ±a muy contextual; puede referirse a una cosa, una molestia o una exclamacion.",
+                      "tags":  [
+                                   "contextual",
+                                   "exclamacion"
+                               ],
+                      "examples":  [
+                                       "Esa monda no prende.",
+                                       "Que monda de problema."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "objeto",
+                                           "keywords":  [
+                                                            "esa",
+                                                            "esto",
+                                                            "prende",
+                                                            "sirve",
+                                                            "arreglo"
+                                                        ],
+                                           "standard":  "cosa",
+                                           "meaning":  "Referencia informal a un objeto o asunto."
+                                       },
+                                       {
+                                           "name":  "problema",
+                                           "keywords":  [
+                                                            "problema",
+                                                            "daÃ±o",
+                                                            "fallo",
+                                                            "molestia",
+                                                            "grave"
+                                                        ],
+                                           "standard":  "problema",
+                                           "meaning":  "Situacion incomoda o complicada."
+                                       },
+                                       {
+                                           "name":  "sorpresa",
+                                           "keywords":  [
+                                                            "que",
+                                                            "nojoda",
+                                                            "increible",
+                                                            "raro"
+                                                        ],
+                                           "standard":  "vaya sorpresa",
+                                           "meaning":  "Exclamacion de sorpresa o enfasis."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-cule",
+                      "slang":  "cule",
+                      "variants":  [
+                                       "cule",
+                                       "cule de",
+                                       "cule e"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "muy",
+                      "meaning":  "Intensificador costeÃ±o para aumentar fuerza o cantidad.",
+                      "tags":  [
+                                   "intensificador"
+                               ],
+                      "examples":  [
+                                       "Hace cule de calor."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "intensidad",
+                                           "keywords":  [
+                                                            "calor",
+                                                            "frio",
+                                                            "fila",
+                                                            "lejos",
+                                                            "grande",
+                                                            "hambre"
+                                                        ],
+                                           "standard":  "muy",
+                                           "meaning":  "Marca algo como intenso o abundante."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-tronco",
+                      "slang":  "tronco",
+                      "variants":  [
+                                       "tronco",
+                                       "tronco de",
+                                       "tronco e"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "gran",
+                      "meaning":  "Intensificador para algo grande, llamativo o exagerado.",
+                      "tags":  [
+                                   "intensificador"
+                               ],
+                      "examples":  [
+                                       "Tiene tronco de equipo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "tamaÃ±o",
+                                           "keywords":  [
+                                                            "equipo",
+                                                            "carro",
+                                                            "casa",
+                                                            "problema",
+                                                            "fiesta"
+                                                        ],
+                                           "standard":  "gran",
+                                           "meaning":  "Indica gran tamaÃ±o o importancia."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-barro",
+                      "slang":  "barro",
+                      "variants":  [
+                                       "barro",
+                                       "que barro"
+                                   ],
+                      "zones":  [
+                                    "costeno",
+                                    "caleno"
+                                ],
+                      "standard":  "que mala situacion",
+                      "meaning":  "Expresion para algo desagradable, injusto o lamentable.",
+                      "tags":  [
+                                   "problema",
+                                   "emocion"
+                               ],
+                      "examples":  [
+                                       "Que barro que se daÃ±ara el plan."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "lamentacion",
+                                           "keywords":  [
+                                                            "que",
+                                                            "daÃ±o",
+                                                            "perdio",
+                                                            "mal",
+                                                            "triste",
+                                                            "plan"
+                                                        ],
+                                           "standard":  "que mala situacion",
+                                           "meaning":  "Lamento por algo negativo."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "costeno-tirarsela",
+                      "slang":  "tirarsela",
+                      "variants":  [
+                                       "tirarsela",
+                                       "se la tira",
+                                       "tirandosela",
+                                       "te la tiras"
+                                   ],
+                      "zones":  [
+                                    "costeno"
+                                ],
+                      "standard":  "presumir",
+                      "meaning":  "Actuar como superior, presumir o aparentar demasiado.",
+                      "tags":  [
+                                   "actitud"
+                               ],
+                      "examples":  [
+                                       "No te la tires de importante."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "presuncion",
+                                           "keywords":  [
+                                                            "importante",
+                                                            "plata",
+                                                            "creido",
+                                                            "superior",
+                                                            "aparentar"
+                                                        ],
+                                           "standard":  "presumir",
+                                           "meaning":  "Mostrar una actitud de superioridad."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-hagale",
+                      "slang":  "hagale",
+                      "variants":  [
+                                       "hagale",
+                                       "hagale pues",
+                                       "hagale mijo"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "de acuerdo o adelante",
+                      "meaning":  "Puede aprobar una accion, animar a alguien o cerrar un acuerdo.",
+                      "tags":  [
+                                   "respuesta",
+                                   "accion"
+                               ],
+                      "examples":  [
+                                       "Hagale pues, nos vemos alla."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "acuerdo",
+                                           "keywords":  [
+                                                            "listo",
+                                                            "bueno",
+                                                            "vamos",
+                                                            "nos vemos",
+                                                            "trato"
+                                                        ],
+                                           "standard":  "de acuerdo",
+                                           "meaning":  "Aceptacion informal."
+                                       },
+                                       {
+                                           "name":  "animo",
+                                           "keywords":  [
+                                                            "puede",
+                                                            "dele",
+                                                            "intente",
+                                                            "arranque",
+                                                            "siga"
+                                                        ],
+                                           "standard":  "adelante",
+                                           "meaning":  "Invitacion a actuar."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-mero",
+                      "slang":  "mero",
+                      "variants":  [
+                                       "mero",
+                                       "mera"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "caleno"
+                                ],
+                      "standard":  "gran",
+                      "meaning":  "Intensificador para resaltar calidad, tamaÃ±o o impacto.",
+                      "tags":  [
+                                   "intensificador"
+                               ],
+                      "examples":  [
+                                       "Ese fue mero golazo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "enfasis",
+                                           "keywords":  [
+                                                            "golazo",
+                                                            "fiesta",
+                                                            "susto",
+                                                            "carro",
+                                                            "problema",
+                                                            "plan"
+                                                        ],
+                                           "standard":  "gran",
+                                           "meaning":  "Aumenta el valor o la intensidad de algo."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-amanado",
+                      "slang":  "amanado",
+                      "variants":  [
+                                       "amanado",
+                                       "amanada",
+                                       "muy amanado"
+                                   ],
+                      "zones":  [
+                                    "paisa"
+                                ],
+                      "standard":  "a gusto",
+                      "meaning":  "Estar comodo, adaptado o contento en un lugar.",
+                      "tags":  [
+                                   "emocion",
+                                   "lugar"
+                               ],
+                      "examples":  [
+                                       "Estoy muy amanado en Medellin."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "comodidad",
+                                           "keywords":  [
+                                                            "casa",
+                                                            "ciudad",
+                                                            "trabajo",
+                                                            "lugar",
+                                                            "contento",
+                                                            "comodo"
+                                                        ],
+                                           "standard":  "a gusto",
+                                           "meaning":  "Sentirse bien y adaptado."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-quebrado",
+                      "slang":  "quebrado",
+                      "variants":  [
+                                       "quebrado",
+                                       "quebrada",
+                                       "estoy quebrado"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno"
+                                ],
+                      "standard":  "sin dinero",
+                      "meaning":  "Estar corto de plata o sin recursos en el momento.",
+                      "tags":  [
+                                   "dinero"
+                               ],
+                      "examples":  [
+                                       "No salgo hoy, estoy quebrado."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "dinero",
+                                           "keywords":  [
+                                                            "plata",
+                                                            "pagar",
+                                                            "comprar",
+                                                            "salir",
+                                                            "sueldo",
+                                                            "presteme"
+                                                        ],
+                                           "standard":  "sin dinero",
+                                           "meaning":  "No tener dinero disponible."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "paisa-que-nota",
+                      "slang":  "que nota",
+                      "variants":  [
+                                       "que nota",
+                                       "muy nota"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "caleno"
+                                ],
+                      "standard":  "que bueno",
+                      "meaning":  "Valoracion positiva de una persona, plan o situacion.",
+                      "tags":  [
+                                   "positivo"
+                               ],
+                      "examples":  [
+                                       "Que nota ese concierto."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "positivo",
+                                           "keywords":  [
+                                                            "concierto",
+                                                            "plan",
+                                                            "persona",
+                                                            "detalle",
+                                                            "viaje",
+                                                            "bueno"
+                                                        ],
+                                           "standard":  "que bueno",
+                                           "meaning":  "Algo agradable o admirable."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-parche",
+                      "slang":  "parche",
+                      "variants":  [
+                                       "parche",
+                                       "el parche",
+                                       "parches"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "paisa",
+                                    "caleno"
+                                ],
+                      "standard":  "plan o grupo de amigos",
+                      "meaning":  "Puede ser una salida, una reunion o el grupo con el que se comparte.",
+                      "tags":  [
+                                   "ocio",
+                                   "amistad",
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Vamos al parche del viernes.",
+                                       "Ese es mi parche."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "plan",
+                                           "keywords":  [
+                                                            "viernes",
+                                                            "salir",
+                                                            "rumba",
+                                                            "cine",
+                                                            "vamos",
+                                                            "noche"
+                                                        ],
+                                           "standard":  "plan",
+                                           "meaning":  "Actividad social o salida."
+                                       },
+                                       {
+                                           "name":  "grupo",
+                                           "keywords":  [
+                                                            "amigos",
+                                                            "gente",
+                                                            "mi",
+                                                            "barrio",
+                                                            "equipo"
+                                                        ],
+                                           "standard":  "grupo de amigos",
+                                           "meaning":  "Grupo cercano de personas."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-cucho",
+                      "slang":  "cucho",
+                      "variants":  [
+                                       "cucho",
+                                       "cucha",
+                                       "cuchos"
+                                   ],
+                      "zones":  [
+                                    "rolo"
+                                ],
+                      "standard":  "padre, madre o persona mayor",
+                      "meaning":  "Forma informal para referirse a padres o a una persona mayor.",
+                      "tags":  [
+                                   "familia",
+                                   "persona",
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Mis cuchos llegan tarde.",
+                                       "Ese cucho sabe mucho."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "familia",
+                                           "keywords":  [
+                                                            "mis",
+                                                            "papa",
+                                                            "mama",
+                                                            "casa",
+                                                            "permiso",
+                                                            "familia"
+                                                        ],
+                                           "standard":  "padres",
+                                           "meaning":  "Padre y/o madre."
+                                       },
+                                       {
+                                           "name":  "edad",
+                                           "keywords":  [
+                                                            "seÃ±or",
+                                                            "mayor",
+                                                            "viejo",
+                                                            "experiencia",
+                                                            "sabe"
+                                                        ],
+                                           "standard":  "persona mayor",
+                                           "meaning":  "Persona de mayor edad."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-gomelo",
+                      "slang":  "gomelo",
+                      "variants":  [
+                                       "gomelo",
+                                       "gomela",
+                                       "gomelos"
+                                   ],
+                      "zones":  [
+                                    "rolo"
+                                ],
+                      "standard":  "persona de clase alta o muy refinada",
+                      "meaning":  "Descripcion informal de alguien percibido como adinerado, refinado o pretencioso.",
+                      "tags":  [
+                                   "persona",
+                                   "social"
+                               ],
+                      "examples":  [
+                                       "Ese sitio es muy gomelo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "estatus",
+                                           "keywords":  [
+                                                            "plata",
+                                                            "caro",
+                                                            "zona",
+                                                            "colegio",
+                                                            "fino",
+                                                            "lujo"
+                                                        ],
+                                           "standard":  "de clase alta",
+                                           "meaning":  "Asociado con alto nivel economico o estilo refinado."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-hacer-vaca",
+                      "slang":  "hacer vaca",
+                      "variants":  [
+                                       "hacer vaca",
+                                       "hagamos vaca",
+                                       "hicimos vaca"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "paisa",
+                                    "caleno"
+                                ],
+                      "standard":  "reunir dinero entre varios",
+                      "meaning":  "Juntar aportes de varias personas para comprar o pagar algo.",
+                      "tags":  [
+                                   "dinero",
+                                   "grupo"
+                               ],
+                      "examples":  [
+                                       "Hagamos vaca para la pizza."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "colecta",
+                                           "keywords":  [
+                                                            "pizza",
+                                                            "comprar",
+                                                            "pagar",
+                                                            "aporte",
+                                                            "todos",
+                                                            "plata"
+                                                        ],
+                                           "standard":  "reunir dinero entre varios",
+                                           "meaning":  "Colecta informal."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "rolo-tinto",
+                      "slang":  "tinto",
+                      "variants":  [
+                                       "tinto",
+                                       "tintico"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "paisa"
+                                ],
+                      "standard":  "cafe negro",
+                      "meaning":  "Cafe negro pequeÃ±o, comun en conversaciones cotidianas.",
+                      "tags":  [
+                                   "comida",
+                                   "bebida"
+                               ],
+                      "examples":  [
+                                       "Nos tomamos un tintico."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "bebida",
+                                           "keywords":  [
+                                                            "cafe",
+                                                            "tomar",
+                                                            "maÃ±ana",
+                                                            "vaso",
+                                                            "pan",
+                                                            "oficina"
+                                                        ],
+                                           "standard":  "cafe negro",
+                                           "meaning":  "Bebida de cafe sin leche."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-achalay",
+                      "slang":  "achalay",
+                      "variants":  [
+                                       "achalay"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "que bonito o que ternura",
+                      "meaning":  "Exclamacion de aprecio, ternura o admiracion.",
+                      "tags":  [
+                                   "exclamacion",
+                                   "positivo"
+                               ],
+                      "examples":  [
+                                       "Achalay, que guagua tan linda."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "ternura",
+                                           "keywords":  [
+                                                            "lindo",
+                                                            "bonito",
+                                                            "guagua",
+                                                            "ternura",
+                                                            "hermoso"
+                                                        ],
+                                           "standard":  "que bonito",
+                                           "meaning":  "Expresa admiracion afectuosa."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-arrarray",
+                      "slang":  "arrarray",
+                      "variants":  [
+                                       "arrarray",
+                                       "aray"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "ay, que dolor o quemadura",
+                      "meaning":  "Exclamacion ante dolor, quemadura o contacto con algo caliente.",
+                      "tags":  [
+                                   "exclamacion",
+                                   "dolor"
+                               ],
+                      "examples":  [
+                                       "Arrarray, esa olla esta caliente."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "dolor",
+                                           "keywords":  [
+                                                            "dolor",
+                                                            "golpe",
+                                                            "quemo",
+                                                            "caliente",
+                                                            "olla",
+                                                            "mano"
+                                                        ],
+                                           "standard":  "ay, que dolor",
+                                           "meaning":  "Reaccion a dolor fisico o calor."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-guambra",
+                      "slang":  "guambra",
+                      "variants":  [
+                                       "guambra",
+                                       "guambras"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "niÃ±o o joven",
+                      "meaning":  "Persona joven, muchacho o niÃ±o en habla andina.",
+                      "tags":  [
+                                   "persona"
+                               ],
+                      "examples":  [
+                                       "Ese guambra estudia en la tarde."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "juventud",
+                                           "keywords":  [
+                                                            "colegio",
+                                                            "estudia",
+                                                            "joven",
+                                                            "niÃ±o",
+                                                            "familia"
+                                                        ],
+                                           "standard":  "niÃ±o o joven",
+                                           "meaning":  "Persona de poca edad."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-mishqui",
+                      "slang":  "mishqui",
+                      "variants":  [
+                                       "mishqui",
+                                       "mishky"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "rico o dulce",
+                      "meaning":  "Algo sabroso, agradable al gusto o dulce.",
+                      "tags":  [
+                                   "comida",
+                                   "positivo"
+                               ],
+                      "examples":  [
+                                       "Ese dulce esta mishqui."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "sabor",
+                                           "keywords":  [
+                                                            "dulce",
+                                                            "comida",
+                                                            "sopa",
+                                                            "rico",
+                                                            "sabroso",
+                                                            "postre"
+                                                        ],
+                                           "standard":  "rico",
+                                           "meaning":  "Buen sabor."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "pastuso-chulla",
+                      "slang":  "chulla",
+                      "variants":  [
+                                       "chulla"
+                                   ],
+                      "zones":  [
+                                    "pastuso"
+                                ],
+                      "standard":  "solo o unico",
+                      "meaning":  "Uno solo, incompleto o sin pareja.",
+                      "tags":  [
+                                   "cantidad"
+                               ],
+                      "examples":  [
+                                       "Me quedo chulla media."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "cantidad",
+                                           "keywords":  [
+                                                            "uno",
+                                                            "solo",
+                                                            "media",
+                                                            "par",
+                                                            "zapato",
+                                                            "queda"
+                                                        ],
+                                           "standard":  "solo o unico",
+                                           "meaning":  "Algo que no tiene par o queda de a uno."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-mira-ve",
+                      "slang":  "mira ve",
+                      "variants":  [
+                                       "mira ve",
+                                       "mira ve pues",
+                                       "ve mira"
+                                   ],
+                      "zones":  [
+                                    "caleno"
+                                ],
+                      "standard":  "oye, mira",
+                      "meaning":  "Llamado de atencion muy usado en conversacion caleÃ±a.",
+                      "tags":  [
+                                   "muletilla",
+                                   "conversacion"
+                               ],
+                      "examples":  [
+                                       "Mira ve, vamos por cholado."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "llamado",
+                                           "keywords":  [
+                                                            "vamos",
+                                                            "oiga",
+                                                            "veni",
+                                                            "escucha",
+                                                            "mira"
+                                                        ],
+                                           "standard":  "oye, mira",
+                                           "meaning":  "Abre o enfatiza una conversacion."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-empeliculado",
+                      "slang":  "empeliculado",
+                      "variants":  [
+                                       "empeliculado",
+                                       "empeliculada",
+                                       "empeliculao"
+                                   ],
+                      "zones":  [
+                                    "caleno"
+                                ],
+                      "standard":  "obsesionado o exagerado",
+                      "meaning":  "Estar muy metido en una idea, plan o drama.",
+                      "tags":  [
+                                   "emocion",
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Esta empeliculado con ese negocio."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "obsesion",
+                                           "keywords":  [
+                                                            "idea",
+                                                            "negocio",
+                                                            "plan",
+                                                            "pelicula",
+                                                            "obsesionado"
+                                                        ],
+                                           "standard":  "obsesionado",
+                                           "meaning":  "Muy concentrado o ilusionado con algo."
+                                       },
+                                       {
+                                           "name":  "drama",
+                                           "keywords":  [
+                                                            "drama",
+                                                            "problema",
+                                                            "exagerando",
+                                                            "pelea"
+                                                        ],
+                                           "standard":  "exagerado",
+                                           "meaning":  "Dar demasiada importancia a una situacion."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-guaro",
+                      "slang":  "guaro",
+                      "variants":  [
+                                       "guaro",
+                                       "guarito"
+                                   ],
+                      "zones":  [
+                                    "caleno",
+                                    "paisa",
+                                    "rolo"
+                                ],
+                      "standard":  "aguardiente",
+                      "meaning":  "Bebida alcoholica popular en celebraciones.",
+                      "tags":  [
+                                   "bebida",
+                                   "fiesta"
+                               ],
+                      "examples":  [
+                                       "Llevemos guaro para la rumba."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "bebida",
+                                           "keywords":  [
+                                                            "rumba",
+                                                            "trago",
+                                                            "fiesta",
+                                                            "botella",
+                                                            "tomar"
+                                                        ],
+                                           "standard":  "aguardiente",
+                                           "meaning":  "Licor anisado colombiano."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-bien-pueda",
+                      "slang":  "bien pueda",
+                      "variants":  [
+                                       "bien pueda",
+                                       "bien pueda siga",
+                                       "pueda siga"
+                                   ],
+                      "zones":  [
+                                    "caleno",
+                                    "paisa",
+                                    "rolo"
+                                ],
+                      "standard":  "adelante o con gusto",
+                      "meaning":  "Formula amable para permitir, invitar o responder cortesmente.",
+                      "tags":  [
+                                   "cortesia"
+                               ],
+                      "examples":  [
+                                       "Bien pueda siga y se sienta."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "permiso",
+                                           "keywords":  [
+                                                            "siga",
+                                                            "entre",
+                                                            "pase",
+                                                            "siÃ©ntese",
+                                                            "permiso"
+                                                        ],
+                                           "standard":  "adelante",
+                                           "meaning":  "Invitacion a pasar o continuar."
+                                       },
+                                       {
+                                           "name":  "respuesta",
+                                           "keywords":  [
+                                                            "gracias",
+                                                            "favor",
+                                                            "ayuda",
+                                                            "con gusto"
+                                                        ],
+                                           "standard":  "con gusto",
+                                           "meaning":  "Respuesta cortes."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "caleno-chuspa",
+                      "slang":  "chuspa",
+                      "variants":  [
+                                       "chuspa",
+                                       "chuspita"
+                                   ],
+                      "zones":  [
+                                    "caleno",
+                                    "rolo"
+                                ],
+                      "standard":  "bolsa",
+                      "meaning":  "Bolsa plastica o empaque pequeÃ±o.",
+                      "tags":  [
+                                   "objeto"
+                               ],
+                      "examples":  [
+                                       "Me regala una chuspa para llevar esto."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "objeto",
+                                           "keywords":  [
+                                                            "bolsa",
+                                                            "llevar",
+                                                            "mercado",
+                                                            "guardar",
+                                                            "plastico"
+                                                        ],
+                                           "standard":  "bolsa",
+                                           "meaning":  "Recipiente flexible para cargar objetos."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-hato",
+                      "slang":  "hato",
+                      "variants":  [
+                                       "hato",
+                                       "el hato"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "finca ganadera",
+                      "meaning":  "Propiedad rural dedicada al ganado.",
+                      "tags":  [
+                                   "campo",
+                                   "ganaderia"
+                               ],
+                      "examples":  [
+                                       "Vamos para el hato al amanecer."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "ganaderia",
+                                           "keywords":  [
+                                                            "ganado",
+                                                            "finca",
+                                                            "vaquero",
+                                                            "amanecer",
+                                                            "llano"
+                                                        ],
+                                           "standard":  "finca ganadera",
+                                           "meaning":  "Espacio rural de cria y trabajo con ganado."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-caney",
+                      "slang":  "caney",
+                      "variants":  [
+                                       "caney"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "cobertizo rural",
+                      "meaning":  "Construccion abierta usada para descanso, cocina o reuniones en el campo.",
+                      "tags":  [
+                                   "campo",
+                                   "lugar"
+                               ],
+                      "examples":  [
+                                       "Nos vemos en el caney despues del ordeÃ±o."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "lugar",
+                                           "keywords":  [
+                                                            "descanso",
+                                                            "cocina",
+                                                            "reunion",
+                                                            "finca",
+                                                            "sombra"
+                                                        ],
+                                           "standard":  "cobertizo rural",
+                                           "meaning":  "Lugar techado y abierto en zona rural."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-chinchorro",
+                      "slang":  "chinchorro",
+                      "variants":  [
+                                       "chinchorro",
+                                       "chinchorrito"
+                                   ],
+                      "zones":  [
+                                    "llanero",
+                                    "costeno"
+                                ],
+                      "standard":  "hamaca",
+                      "meaning":  "Tejido colgante para descansar o dormir.",
+                      "tags":  [
+                                   "objeto",
+                                   "descanso"
+                               ],
+                      "examples":  [
+                                       "Me acuesto en el chinchorro un rato."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "descanso",
+                                           "keywords":  [
+                                                            "dormir",
+                                                            "acuesto",
+                                                            "descansar",
+                                                            "sombra",
+                                                            "colgar"
+                                                        ],
+                                           "standard":  "hamaca",
+                                           "meaning":  "Cama colgante de descanso."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-morichal",
+                      "slang":  "morichal",
+                      "variants":  [
+                                       "morichal",
+                                       "morichales"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "zona de palmas y agua",
+                      "meaning":  "Ecosistema del llano con palmas de moriche, humedad y fauna.",
+                      "tags":  [
+                                   "campo",
+                                   "naturaleza"
+                               ],
+                      "examples":  [
+                                       "El ganado paso cerca del morichal."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "naturaleza",
+                                           "keywords":  [
+                                                            "palma",
+                                                            "agua",
+                                                            "ganado",
+                                                            "estero",
+                                                            "fauna",
+                                                            "llano"
+                                                        ],
+                                           "standard":  "zona de palmas y agua",
+                                           "meaning":  "Paisaje humedo con palmas de moriche."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "llanero-cachilapo",
+                      "slang":  "cachilapo",
+                      "variants":  [
+                                       "cachilapo",
+                                       "cachilapa"
+                                   ],
+                      "zones":  [
+                                    "llanero"
+                                ],
+                      "standard":  "ganado suelto o sin marcar",
+                      "meaning":  "Animal de ganado que anda libre, sin dueÃ±o claro o sin marca visible.",
+                      "tags":  [
+                                   "ganaderia"
+                               ],
+                      "examples":  [
+                                       "Ese becerro parece cachilapo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "ganado",
+                                           "keywords":  [
+                                                            "becerro",
+                                                            "res",
+                                                            "marca",
+                                                            "suelto",
+                                                            "sabana",
+                                                            "ganado"
+                                                        ],
+                                           "standard":  "ganado suelto o sin marcar",
+                                           "meaning":  "Animal sin control o marca definida."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-vaina",
+                      "slang":  "vaina",
+                      "variants":  [
+                                       "vaina",
+                                       "vainita",
+                                       "vainas"
+                                   ],
+                      "zones":  [
+                                    "costeno",
+                                    "paisa",
+                                    "rolo",
+                                    "caleno",
+                                    "llanero"
+                                ],
+                      "standard":  "cosa, asunto o problema",
+                      "meaning":  "Palabra comodin para objetos, asuntos, situaciones o problemas segun el contexto.",
+                      "tags":  [
+                                   "contextual",
+                                   "comodin"
+                               ],
+                      "examples":  [
+                                       "Pase esa vaina.",
+                                       "Tengo una vaina complicada."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "objeto",
+                                           "keywords":  [
+                                                            "esa",
+                                                            "esta",
+                                                            "paseme",
+                                                            "traiga",
+                                                            "coger"
+                                                        ],
+                                           "standard":  "cosa",
+                                           "meaning":  "Objeto no nombrado de forma especifica."
+                                       },
+                                       {
+                                           "name":  "asunto",
+                                           "keywords":  [
+                                                            "tema",
+                                                            "asunto",
+                                                            "trabajo",
+                                                            "reunion",
+                                                            "pendiente"
+                                                        ],
+                                           "standard":  "asunto",
+                                           "meaning":  "Tema o situacion por resolver."
+                                       },
+                                       {
+                                           "name":  "problema",
+                                           "keywords":  [
+                                                            "grave",
+                                                            "complicada",
+                                                            "problema",
+                                                            "mal",
+                                                            "daÃ±o"
+                                                        ],
+                                           "standard":  "problema",
+                                           "meaning":  "Situacion negativa o complicada."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-pilas",
+                      "slang":  "pilas",
+                      "variants":  [
+                                       "pilas",
+                                       "pongase pilas",
+                                       "estar pilas"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno",
+                                    "costeno"
+                                ],
+                      "standard":  "atento o tenga cuidado",
+                      "meaning":  "Advertencia para estar alerta, esforzarse o actuar rapido.",
+                      "tags":  [
+                                   "advertencia",
+                                   "accion",
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Pilas con el celular.",
+                                       "Pongase pilas con la tarea."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "cuidado",
+                                           "keywords":  [
+                                                            "celular",
+                                                            "calle",
+                                                            "robo",
+                                                            "cuidado",
+                                                            "ojo"
+                                                        ],
+                                           "standard":  "tenga cuidado",
+                                           "meaning":  "Advertencia ante un riesgo."
+                                       },
+                                       {
+                                           "name":  "esfuerzo",
+                                           "keywords":  [
+                                                            "tarea",
+                                                            "trabajo",
+                                                            "estudio",
+                                                            "entrega",
+                                                            "rapido"
+                                                        ],
+                                           "standard":  "pongase atento",
+                                           "meaning":  "Invitacion a esforzarse o reaccionar."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-fresco",
+                      "slang":  "fresco",
+                      "variants":  [
+                                       "fresco",
+                                       "fresca",
+                                       "frescos"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno",
+                                    "costeno"
+                                ],
+                      "standard":  "tranquilo",
+                      "meaning":  "Indica calma, permiso o que no hay problema.",
+                      "tags":  [
+                                   "respuesta",
+                                   "emocion"
+                               ],
+                      "examples":  [
+                                       "Fresco, yo lo hago.",
+                                       "Este fresco que llegamos."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "calma",
+                                           "keywords":  [
+                                                            "tranquilo",
+                                                            "no pasa nada",
+                                                            "llegamos",
+                                                            "espera",
+                                                            "calma"
+                                                        ],
+                                           "standard":  "tranquilo",
+                                           "meaning":  "Mensaje para bajar preocupacion."
+                                       },
+                                       {
+                                           "name":  "permiso",
+                                           "keywords":  [
+                                                            "yo",
+                                                            "hago",
+                                                            "ayudo",
+                                                            "pago",
+                                                            "resuelvo"
+                                                        ],
+                                           "standard":  "no hay problema",
+                                           "meaning":  "Aceptacion o disposicion a ayudar."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-lucas",
+                      "slang":  "lucas",
+                      "variants":  [
+                                       "lucas",
+                                       "luca"
+                                   ],
+                      "zones":  [
+                                    "rolo",
+                                    "paisa",
+                                    "caleno"
+                                ],
+                      "standard":  "dinero",
+                      "meaning":  "Forma coloquial de hablar de dinero, a menudo miles de pesos.",
+                      "tags":  [
+                                   "dinero"
+                               ],
+                      "examples":  [
+                                       "Me costo veinte lucas."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "dinero",
+                                           "keywords":  [
+                                                            "costo",
+                                                            "vale",
+                                                            "pagar",
+                                                            "plata",
+                                                            "mil",
+                                                            "comprar"
+                                                        ],
+                                           "standard":  "dinero",
+                                           "meaning":  "Monto o plata disponible."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-echar-los-perros",
+                      "slang":  "echar los perros",
+                      "variants":  [
+                                       "echar los perros",
+                                       "le echo los perros",
+                                       "echandole los perros"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno",
+                                    "costeno"
+                                ],
+                      "standard":  "coquetear",
+                      "meaning":  "Intentar conquistar o coquetear con alguien.",
+                      "tags":  [
+                                   "relaciones"
+                               ],
+                      "examples":  [
+                                       "Le esta echando los perros a la vecina."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "coqueteo",
+                                           "keywords":  [
+                                                            "novia",
+                                                            "novio",
+                                                            "vecina",
+                                                            "gustar",
+                                                            "conquistar",
+                                                            "coquetear"
+                                                        ],
+                                           "standard":  "coquetear",
+                                           "meaning":  "Mostrar interes romantico."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-parchar",
+                      "slang":  "parchar",
+                      "variants":  [
+                                       "parchar",
+                                       "parchando",
+                                       "parchemos"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno"
+                                ],
+                      "standard":  "pasar el rato o reunirse",
+                      "meaning":  "Compartir tiempo con amigos, descansar o hacer un plan informal.",
+                      "tags":  [
+                                   "ocio",
+                                   "amistad"
+                               ],
+                      "examples":  [
+                                       "Vamos a parchar en la casa."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "reunion",
+                                           "keywords":  [
+                                                            "amigos",
+                                                            "casa",
+                                                            "salir",
+                                                            "plan",
+                                                            "rato",
+                                                            "viernes"
+                                                        ],
+                                           "standard":  "reunirse",
+                                           "meaning":  "Encontrarse con otras personas."
+                                       },
+                                       {
+                                           "name":  "descanso",
+                                           "keywords":  [
+                                                            "tranquilo",
+                                                            "descansar",
+                                                            "musica",
+                                                            "hablar"
+                                                        ],
+                                           "standard":  "pasar el rato",
+                                           "meaning":  "Estar sin afan haciendo algo informal."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-maluco",
+                      "slang":  "maluco",
+                      "variants":  [
+                                       "maluco",
+                                       "maluca",
+                                       "maluquera"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno",
+                                    "costeno"
+                                ],
+                      "standard":  "desagradable o enfermo",
+                      "meaning":  "Puede describir malestar fisico, mal sabor o una situacion desagradable.",
+                      "tags":  [
+                                   "contextual",
+                                   "emocion",
+                                   "salud"
+                               ],
+                      "examples":  [
+                                       "Me siento maluco.",
+                                       "Ese olor esta maluco."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "salud",
+                                           "keywords":  [
+                                                            "siento",
+                                                            "dolor",
+                                                            "estomago",
+                                                            "mareo",
+                                                            "enfermo"
+                                                        ],
+                                           "standard":  "enfermo",
+                                           "meaning":  "Malestar fisico."
+                                       },
+                                       {
+                                           "name":  "desagrado",
+                                           "keywords":  [
+                                                            "olor",
+                                                            "sabor",
+                                                            "situacion",
+                                                            "ambiente",
+                                                            "feo"
+                                                        ],
+                                           "standard":  "desagradable",
+                                           "meaning":  "Algo que causa rechazo o incomodidad."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-rumba",
+                      "slang":  "rumba",
+                      "variants":  [
+                                       "rumba",
+                                       "rumbear",
+                                       "rumbeando"
+                                   ],
+                      "zones":  [
+                                    "costeno",
+                                    "paisa",
+                                    "rolo",
+                                    "caleno"
+                                ],
+                      "standard":  "fiesta o salir de fiesta",
+                      "meaning":  "Fiesta, baile o actividad nocturna social.",
+                      "tags":  [
+                                   "fiesta",
+                                   "baile"
+                               ],
+                      "examples":  [
+                                       "Vamos de rumba el sabado."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "fiesta",
+                                           "keywords":  [
+                                                            "sabado",
+                                                            "noche",
+                                                            "discoteca",
+                                                            "baile",
+                                                            "musica",
+                                                            "salir"
+                                                        ],
+                                           "standard":  "fiesta",
+                                           "meaning":  "Evento social con musica o baile."
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "general-man",
+                      "slang":  "man",
+                      "variants":  [
+                                       "man",
+                                       "manes"
+                                   ],
+                      "zones":  [
+                                    "paisa",
+                                    "rolo",
+                                    "caleno",
+                                    "costeno"
+                                ],
+                      "standard":  "hombre o persona",
+                      "meaning":  "Forma informal de referirse a un hombre o a una persona.",
+                      "tags":  [
+                                   "persona",
+                                   "contextual"
+                               ],
+                      "examples":  [
+                                       "Ese man trabaja conmigo."
+                                   ],
+                      "contexts":  [
+                                       {
+                                           "name":  "persona",
+                                           "keywords":  [
+                                                            "ese",
+                                                            "un",
+                                                            "trabaja",
+                                                            "dijo",
+                                                            "vino",
+                                                            "conozco"
+                                                        ],
+                                           "standard":  "hombre",
+                                           "meaning":  "Referencia informal a un hombre."
+                                       },
+                                       {
+                                           "name":  "grupo",
+                                           "keywords":  [
+                                                            "manes",
+                                                            "amigos",
+                                                            "equipo",
+                                                            "parche"
+                                                        ],
+                                           "standard":  "personas",
+                                           "meaning":  "Referencia informal a varias personas."
+                                       }
+                                   ]
+                  }
+              ]
+}

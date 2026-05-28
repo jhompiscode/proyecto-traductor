@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traductor de Jergas Colombianas</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Prototipo local</p>
+        <h1>Traductor de Jergas Colombianas</h1>
+      </div>
+      <div class="connection-pill" id="connectionStatus">Conectando</div>
+    </header>
+
+    <main class="app-shell">
+      <section class="translator-panel" aria-labelledby="translatorTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Zona de traducción</p>
+            <h2 id="translatorTitle">Texto, audio y contexto</h2>
+          </div>
+          <div class="translator-options">
+            <select id="zoneSelect" aria-label="Zona de jerga">
+            <option value="auto">Detectar automáticamente</option>
+            </select>
+            <label class="ai-toggle" title="Usa Gemini desde el backend cuando hay API key configurada">
+              <input id="useAiToggle" type="checkbox" disabled />
+              <span>Mejorar con IA</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="input-grid">
+          <label class="field-block">
+            <span>Jerga o frase</span>
+            <textarea
+              id="sourceText"
+              rows="9"
+              placeholder="Ejemplo: Parce, que chimba ese parche."
+            ></textarea>
+          </label>
+
+          <div class="result-block" aria-live="polite">
+            <div class="result-toolbar">
+              <span>Traducción neutra</span>
+              <button class="ghost-button" id="copyResultButton" type="button">Copiar</button>
+            </div>
+            <div class="translated-output" id="translatedOutput">
+              La traducción aparecerá aquí.
+            </div>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button id="listenButton" class="secondary-button" type="button">Dictar audio</button>
+          <button id="translateButton" class="primary-button" type="button">Traducir</button>
+          <button id="clearButton" class="ghost-button" type="button">Limpiar</button>
+        </div>
+
+        <div class="insight-grid">
+          <div class="metric-box">
+            <span>Zona detectada</span>
+            <strong id="detectedZone">Sin detectar</strong>
+          </div>
+          <div class="metric-box">
+            <span>Confianza</span>
+            <strong id="confidenceValue">0%</strong>
+          </div>
+          <div class="metric-box wide">
+            <span>Lectura contextual</span>
+            <div id="contextMatches" class="chips">Sin coincidencias todavia</div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="dictionary-panel" aria-labelledby="dictionaryTitle">
+        <div class="panel-heading compact">
+          <div>
+            <p class="eyebrow">Zona de diccionario</p>
+            <h2 id="dictionaryTitle">Jergas guardadas</h2>
+          </div>
+        </div>
+
+        <div class="dictionary-controls">
+          <select id="dictionaryZone" aria-label="Filtrar zona">
+            <option value="all">Todas las zonas</option>
+          </select>
+          <input id="dictionarySearch" type="search" placeholder="Buscar jerga" />
+        </div>
+
+        <div class="dictionary-list" id="dictionaryList" aria-live="polite"></div>
+
+        <form class="add-form" id="addTermForm">
+          <h3>Agregar palabra</h3>
+          <div class="form-grid">
+            <label>
+              <span>Zona</span>
+              <select id="newZone" required></select>
+            </label>
+            <label>
+              <span>Jerga</span>
+              <input id="newSlang" required placeholder="Ej: parcero" />
+            </label>
+            <label>
+            <span>Traducción</span>
+              <input id="newStandard" required placeholder="Ej: amigo" />
+            </label>
+            <label>
+              <span>Contexto</span>
+              <input id="newKeywords" placeholder="palabras clave separadas por coma" />
+            </label>
+            <label class="full">
+              <span>Significado</span>
+              <textarea id="newMeaning" rows="3" placeholder="Descripción corta"></textarea>
+            </label>
+          </div>
+          <button class="primary-button full-width" type="submit">Guardar en diccionario</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </aside>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
