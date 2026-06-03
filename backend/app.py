@@ -3,9 +3,15 @@ from __future__ import annotations
 import argparse
 import json
 import mimetypes
+import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
+
+# Asegurar que podemos importar módulos hermanos
+_backend_dir = Path(__file__).parent
+if str(_backend_dir) not in sys.path:
+    sys.path.insert(0, str(_backend_dir))
 
 from gemini_client import (
     GeminiClientError,
@@ -203,15 +209,22 @@ def main() -> None:
     parser.add_argument("--port", default=8000, type=int)
     args = parser.parse_args()
 
-    server = ThreadingHTTPServer((args.host, args.port), SlangTranslatorHandler)
-    print(f"Traductor de jergas listo en http://{args.host}:{args.port}")
-    print("Presiona Ctrl+C para detener el servidor.")
     try:
+        server = ThreadingHTTPServer((args.host, args.port), SlangTranslatorHandler)
+        print(f"Traductor de jergas listo en http://{args.host}:{args.port}")
+        print("Presiona Ctrl+C para detener el servidor.")
         server.serve_forever()
     except KeyboardInterrupt:
         print("\nServidor detenido.")
+    except Exception as e:
+        print(f"Error al iniciar el servidor: {e}")
+        import traceback
+        traceback.print_exc()
     finally:
-        server.server_close()
+        try:
+            server.server_close()
+        except:
+            pass
 
 
 if __name__ == "__main__":

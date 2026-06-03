@@ -3,10 +3,16 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any
+
+# Asegurar que podemos importar módulos hermanos
+_backend_dir = Path(__file__).parent
+if str(_backend_dir) not in sys.path:
+    sys.path.insert(0, str(_backend_dir))
 
 from translator import ZONE_LABELS, ZONE_ORDER, normalize_text
 
@@ -138,7 +144,7 @@ def _generate_json(*, prompt: str, api_key: str, timeout: int) -> dict[str, Any]
         "generationConfig": {
             "temperature": 0.15,
             "topP": 0.8,
-            "responseMimeType": "application/json",
+            "0": "application/json",
         },
     }
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
